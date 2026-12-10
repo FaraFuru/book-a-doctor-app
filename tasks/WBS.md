@@ -3,7 +3,7 @@
 ## Milestones
 
 ### Milestone 1: Project Setup and Configuration
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -34,8 +34,12 @@ multer.
 nodemon.
 
 
+#### Tasks
+- [x] **Environment Setup** (done) — high priority
+- [x] **Requirement Specification** (done) — high priority
+
 ### Milestone 2: Backend Development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -73,8 +77,13 @@ Error Handling:
 Implement error handling middleware to catch and handle any errors that occur during API requests.
 Return appropriate error responses with relevant error messages and HTTP status codes.
 
+#### Tasks
+- [x] **Authentication System** (done) — high priority
+- [x] **Appointment Logic API** (done) — high priority
+- [x] **Document Upload Service** (done) — medium priority
+
 ### Milestone 3: Database Integration
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -100,8 +109,12 @@ These schemas establish relationships between users, doctors, and appointments f
 
 
 
+#### Tasks
+- [x] **Schema Design** (done) — high priority
+- [x] **Data Access Layer** (done) — high priority
+
 ### Milestone 4: Frontend Development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -122,10 +135,20 @@ These schemas establish relationships between users, doctors, and appointments f
 
 
 
+#### Tasks
+- [x] **UI Component Library** (done) — medium priority
+- [x] **Patient Dashboard** (done) — high priority
+- [x] **API Integration** (done) — high priority
+
 ### Milestone 5: Project Implementation
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
 Finally, after completing the backend and frontend development of the Doctor Booking Application, we run the entire project to test its working process and identify any bugs or errors.
+
+#### Tasks
+- [x] **Quality Assurance** (done) — high priority
+- [x] **Deployment** (done) — high priority
+- [x] **Final Documentation** (done) — medium priority
 
