@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  input, select, textarea, button {
+    font: inherit;
+  }
+
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  button:focus-visible,
+  a:focus-visible,
+  [tabindex="0"]:focus-visible {
+    outline: 3px solid #0f766e;
+    outline-offset: 2px;
+  }
+}
+
+/* Modern Web Guidance: Native <dialog> scroll containment & backdrop */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: min(94vw, 720px);
+  width: 100%;
+  max-height: 90vh;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+/* Modern Web Guidance: Container-query responsive accessible tables */
+.mc-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border-radius: 0.75rem;
+}
+
+.mc-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.mc-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+@container (width < 640px) {
+  .mc-table thead {
+    display: none;
+  }
+  .mc-table,
+  .mc-table tbody,
+  .mc-table tr,
+  .mc-table th,
+  .mc-table td {
+    display: block;
+    width: 100%;
+  }
+  .mc-table tr {
+    margin-block-end: 0.75rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background: #ffffff;
+  }
+  .mc-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.4rem 0 !important;
+    border-bottom: 1px dashed #f1f5f9;
+    text-align: right;
+  }
+  .mc-table td:last-child {
+    border-bottom: 0;
+  }
+  .mc-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #475569;
+    text-align: left;
+    flex-shrink: 0;
+  }
+}
+
+/* Visually hidden helper for screen readers */
+.sr-only-focusable {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* Clean Print Mode for Digital E-Prescription & After-Visit Summary */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-prescription,
+  .printable-prescription * {
+    visibility: visible;
+  }
+  .printable-prescription {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 20px;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment & Deployment
+.env
+.env.local
+.env.*.local
+.vercel
+
+# Build outputs
+dist/
+build/
+
+# Logs & OS/Editor files
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime uploads
+Server/uploads/
+
